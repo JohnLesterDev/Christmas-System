@@ -316,6 +316,21 @@
       .action { min-width: 130px; }
     }
 
+    @media (max-width: 560px) and (orientation: portrait) {
+      .game-shell {
+        width: 100vw;
+        height: 100vh;
+        height: 100dvh;
+        max-height: none;
+        aspect-ratio: auto;
+      }
+
+      canvas {
+        object-fit: cover;
+        object-position: 25% center;
+      }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
     }
